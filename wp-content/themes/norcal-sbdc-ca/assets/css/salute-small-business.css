@@ -1,0 +1,352 @@
+/* ============================================
+   SALUTE TO SMALL BUSINESS — PAGE STYLES
+   ============================================ */
+
+/* ── STARS FIXED BACKGROUND ── */
+.stars-bg {
+    background-image: url(https://www.californiasbdc.org/wp-content/uploads/sites/34/2026/04/stars.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center center;
+}
+
+/* ── SALUTE PAGE VARIABLES ── */
+.salute-page {
+    --gold: #c9a84c;
+    --gold-light: #e0c36a;
+    --navy: #0c1425;
+    --navy-light: #131d33;
+    --cream: #f5f0e8;
+    --text-secondary: rgba(255,255,255,0.7);
+    --text-tertiary: rgba(255,255,255,0.45);
+}
+
+/* ── HERO ── */
+.salute-hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 8rem 2rem 6rem;
+    position: relative;
+}
+
+.salute-hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(ellipse 80% 60% at 50% 40%, rgba(201,168,76,0.08) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 80% at 80% 20%, rgba(201,168,76,0.04) 0%, transparent 60%);
+    pointer-events: none;
+}
+
+.salute-hero > * {
+    position: relative;
+    z-index: 1;
+}
+
+.salute-eyebrow {
+    font-size: 0.7rem;
+    font-weight: 600;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 2rem;
+}
+
+.salute-hero h1,
+.salute-hero h1.reg {
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    font-weight: 300;
+    line-height: 1.1;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.salute-hero h1 em {
+    font-style: italic;
+    font-weight: 400;
+    color: var(--gold);
+}
+
+.salute-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 1.25rem auto;
+    border: none;
+}
+
+.salute-meta {
+    font-size: 0.95rem;
+    font-weight: 400;
+    color: var(--text-secondary);
+    line-height: 2;
+    margin-bottom: 2.5rem;
+}
+
+.salute-meta strong {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ── BUTTONS ── */
+.salute-btn {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--navy) !important;
+    background: var(--gold) !important;
+    text-decoration: none !important;
+    padding: 1rem 3rem;
+    border: none;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.salute-btn:hover {
+    background: var(--gold-light) !important;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 30px rgba(201,168,76,0.25);
+}
+
+/* ── EM-DASH DIVIDER ── */
+.salute-dash {
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 1.8rem;
+    color: var(--text-tertiary);
+    font-weight: 300;
+}
+
+/* ── GOLD RULE (small underline accent) ── */
+.gold-rule {
+    display: block;
+    width: 40px;
+    height: 2px;
+    background: var(--gold);
+    margin: 1.25rem 0 1.75rem;
+    border: none;
+}
+
+.gold-rule-center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ── SECTION TYPOGRAPHY ── */
+.salute-section {
+    padding: 5rem 2rem;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.salute-section h2.reg {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.salute-section h2.reg em {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.salute-section p {
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.75;
+    max-width: 640px;
+    margin-bottom: 1.5rem;
+}
+
+/* ── PULLQUOTE ── */
+.salute-pullquote {
+    padding: 4rem 2rem;
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.salute-pullquote h3.reg {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    font-weight: 400;
+    font-style: italic;
+    line-height: 1.55;
+    color: var(--cream);
+}
+
+.salute-pullquote .gold-rule-bottom {
+    width: 50px;
+    margin: 2rem auto 0;
+}
+
+/* ── AGENDA GRID ── */
+.salute-agenda {
+    padding: 5rem 2rem;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.salute-agenda h2.reg {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 300;
+    line-height: 1.2;
+    color: #ffffff;
+    margin-bottom: 0.5rem;
+}
+
+.salute-agenda h2.reg em {
+    font-style: italic;
+    font-weight: 400;
+}
+
+.agenda-item {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 2rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    align-items: start;
+}
+
+.agenda-item:first-child {
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.agenda-time {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    color: var(--gold);
+    padding-top: 0.15rem;
+}
+
+.agenda-title {
+    font-size: 1.35rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+    color: #ffffff;
+}
+
+.agenda-desc {
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    line-height: 1.65;
+}
+
+/* ── VENUE CARD ── */
+.salute-venue-card {
+    background: var(--navy-light);
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 3rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    max-width: 860px;
+    margin: 0 auto 3rem;
+}
+
+.venue-label {
+    font-size: 0.65rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.5rem;
+}
+
+.venue-value.reg {
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+.venue-value a {
+    color: var(--cream);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-color: rgba(255,255,255,0.3);
+    transition: text-decoration-color 0.3s;
+}
+
+.venue-value a:hover {
+    text-decoration-color: var(--gold);
+}
+
+/* ── CONTACT / HOSTED BY ── */
+.salute-hosted {
+    text-align: center;
+    padding: 3rem 2rem 5rem;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.salute-hosted p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+}
+
+.salute-hosted a {
+    color: var(--gold);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(201,168,76,0.4);
+    transition: border-color 0.3s;
+}
+
+.salute-hosted a:hover {
+    border-color: var(--gold);
+}
+
+/* ── BOTTOM CTA ── */
+.salute-bottom-cta {
+    text-align: center;
+    padding: 5rem 2rem 6rem;
+    border-top: 1px solid rgba(255,255,255,0.06);
+}
+
+.salute-bottom-cta h3.reg {
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    font-weight: 300;
+    color: var(--cream);
+    margin-bottom: 1rem;
+}
+
+.salute-bottom-cta p {
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    max-width: 500px;
+    margin: 0 auto 2rem;
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 768px) {
+    .salute-hero {
+        padding: 6rem 1.5rem 4rem;
+        min-height: 80vh;
+    }
+    .salute-section,
+    .salute-agenda {
+        padding: 3.5rem 1.5rem;
+    }
+    .agenda-item {
+        grid-template-columns: 1fr;
+        gap: 0.5rem;
+    }
+    .salute-venue-card {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 2rem;
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+}
