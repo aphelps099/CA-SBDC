@@ -86,3 +86,16 @@ add_filter( 'crown_block_client_story_index_query_args', function( $query_args, 
 	if ( ! empty( $filters->region->queried ) ) $query_args['tax_query'][] = array( 'taxonomy' => 'client_story_region', 'terms' => $filters->region->queried );
 	return $query_args;
 }, 10, 2 );
+
+
+add_action( 'wp_enqueue_scripts', 'ctc_enqueue_salute_styles', 13 );
+function ctc_enqueue_salute_styles() {
+	if ( is_page( 'salute' ) || is_page_template( 'page-salute.php' ) ) {
+		wp_enqueue_style(
+			'salute-small-business',
+			get_stylesheet_directory_uri() . '/assets/css/salute-small-business.css',
+			array( 'crown-child-theme-style' ),
+			filemtime( get_stylesheet_directory() . '/assets/css/salute-small-business.css' )
+		);
+	}
+}
